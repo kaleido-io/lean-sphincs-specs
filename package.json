@@ -1,0 +1,18 @@
+{
+  "name": "leansphincs",
+  "version": "0.1.0",
+  "private": true,
+  "description": "leanSPHINCS Solidity verifier (evm/src/LeanSphincs.sol at e03316d, the commit EIP-8141 pins), packaged so Hardhat 3 projects can install it as an npm git dependency",
+  "license": "(MIT OR Apache-2.0)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ethereum/lean-sphincs.git"
+  },
+  "files": [
+    "evm/src/**/*.sol",
+    "evm/sphincs.py",
+    "LICENSE-MIT",
+    "LICENSE-APACHE",
+    "README.md"
+  ]
+}
